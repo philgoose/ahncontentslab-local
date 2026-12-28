@@ -53,3 +53,32 @@ python3 tools/clean_imweb.py 저장한페이지.html 출력파일.html
 
 ---
 Maintained by [philgoose](https://github.com/philgoose)
+
+## 2026-12-28 · 사용자 중심 개선
+
+복원된 로컬 사이트의 링크와 외부 리소스 상태를 점검합니다.
+
+**[사용 안내 및 직접 검수 도구 열기](guide.html)** — 단계별 시나리오, 검수 체크리스트, 검수 TXT 내려받기.
+
+### 실제 사용 흐름
+1. 소유·사용 권한 확인
+2. 로컬 테스트
+3. 누락 링크 목록 작성
+4. 사이트 소유자 승인 후 배포
+
+### 검수할 항목
+- [ ] 이미지/폰트 사용 권한
+- [ ] 404
+- [ ] 외부 추적·임베드
+- [ ] 실제 연락처 공개 범위
+
+### 사용 범위
+원본 사이트 디자인·자산을 재구성하지 않습니다. 게시 권한이 확인되지 않아 복제 화면은 수정하지 않습니다.
+
+### UI/UX 참고 자료
+- [Primer CSS](https://github.com/primer/css) — 디자인 토큰과 명확한 컨트롤 계층 참고 (MIT).
+- [Tabler](https://github.com/tabler/tabler) — 반응형 대시보드·카드·상태 표시 패턴 참고.
+- [W3C WCAG 2.2: Focus Visible](https://www.w3.org/WAI/WCAG22/Understanding/focus-visible), [Target Size](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum) — 키보드 초점과 조작 대상 크기 참고.
+
+위 자료의 설계 원칙만 참고하여 자체 코드를 작성했으며 원본 UI·이미지·라이브러리 코드의 복제나 새로운 외부 의존성 추가는 하지 않았습니다.
+
